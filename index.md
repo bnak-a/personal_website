@@ -3,3 +3,4 @@
 - Natto Bacon Pasta
 - Cinnamon Rolls
 - Chicken Katsu
+![natto bacon pasta](./IMG_7748.heic)
