@@ -4,3 +4,4 @@
 - Cinnamon Rolls
 - Chicken Katsu
 ![natto bacon pasta](./IMG_7748.png)
+[data.md](https://bnak-a.github.io/personal_website/data)
